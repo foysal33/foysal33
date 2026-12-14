@@ -92,7 +92,7 @@ A learning project focused on building and simulating a small robot car that fol
 - **GitHub:** [@foysal33](https://github.com/foysal33)
 - **Email:** [lutforrahmanfoysal@gmail.com](mailto:lutforrahmanfoysal@gmail.com)
 - **Location:** Gazipur, Bangladesh
-- **Facebook:**https://www.facebook.com/share/1CaWVKGifB/(https://www.facebook.com/)
+- Facebook :https://www.facebook.com/share/1CaWVKGifB/(https://www.facebook.com/)
  
 
 ---
