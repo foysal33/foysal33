@@ -69,6 +69,7 @@ A learning project focused on building and simulating a small robot car that fol
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=foysal33&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/foysal33)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=foysal33&theme=tokyonight&hide_border=true)](https://github.com/foysal33)
+[![Facebook](https://www.facebook.com/share/1CaWVKGifB/)](https://www.facebook.com/)
 
 </div>
 
@@ -91,6 +92,7 @@ A learning project focused on building and simulating a small robot car that fol
 - **GitHub:** [@foysal33](https://github.com/foysal33)
 - **Email:** [lutforrahmanfoysal@gmail.com](mailto:lutforrahmanfoysal@gmail.com)
 - **Location:** Gazipur, Bangladesh
+- **Facebook:** 
 
 ---
 
