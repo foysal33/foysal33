@@ -9,6 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-foysal33-181717?style=for-the-badge&logo=github)](https://github.com/foysal33)
 [![Email](https://img.shields.io/badge/Email-Contact-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lutforrahmanfoysal@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Gazipur%2C%20Bangladesh-168B62?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Gazipur+Bangladesh)
+[![Facebook](https://www.facebook.com/share/1CaWVKGifB/)](https://www.facebook.com/)
 
 </div>
 
